@@ -1,10 +1,10 @@
 {
-  "versionCode": 327,
-  "versionName": "1.0.233",
+  "versionCode": 328,
+  "versionName": "1.0.234",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "إضافة عرض اسم السيرفر الحالي ورقم إصدار التطبيق في الصفحة الرئيسية دون تعديل مسارات السيرفرات أو المشغل."
+    "إظهار كلمة المرور أثناء الكتابة وإلغاء التصحيح التلقائي واقتراح الكلمات في حقل كلمة المرور، مع المحافظة على تحسينات الإصدار السابق."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v327-smart-home.apk",
-  "sha256": "1744430d752626a5e9a4c3ea0fd25a679d66274711e2bc9de2fe5c314081c988"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v328-password-visibility-20261216_195050_614386.apk",
+  "sha256": "2307d1ef5e385b37937e698968240c563961b653e7dc45a4fc2b1adfd809aa19"
 }
