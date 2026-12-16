@@ -1,11 +1,11 @@
 {
-  "versionCode": 324,
-  "versionName": "1.0.230",
+  "versionCode": 325,
+  "versionName": "1.0.231",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "توضيح طريقة الوصول إلى المسار الصوتي: الضغط المطوّل على OK أثناء المشاهدة بملء الشاشة ثم اختيار المسار الصوتي.",
-    "إبراز زر OK في التنبيه وتمديد ظهوره إلى 7 ثوانٍ، دون تغيير التحكم أو قائمة الصوت أو محرك التشغيل."
+    "توحيد تصميم نافذة الترجمة في البث المباشر مع ثيم GOLD، وتحسين الألوان والحجم حسب الشاشة.",
+    "الحفاظ على آلية اختيار الترجمة وإيقافها، وقائمة الصوت ومحرك التشغيل دون تغيير."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v324-20261216-181055-689881.apk",
-  "sha256": "74db09f0c5feba19d0162d6ab44e35b7bfce48fbbdb14af736968bfe15666c73"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v325-20261216-182128-612747.apk",
+  "sha256": "493970d604cbfb488f4b78738cff87b3e7c2ed5b80cd2ac0e3068f812a1e3f24"
 }
