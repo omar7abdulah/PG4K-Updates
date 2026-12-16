@@ -1,10 +1,10 @@
 {
-  "versionCode": 335,
-  "versionName": "1.0.241",
+  "versionCode": 336,
+  "versionName": "1.0.242",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تحسين الانتقال عند فتح شاشة مباريات اليوم لمعالجة الرمش اللحظي، مع الحفاظ على تصميم GOLD V2.3 والشعارات وبقية وظائف التطبيق."
+    "تحسين حركة الدخول والخروج من شاشة مباريات اليوم لمعالجة الرمش والتداخل اللحظي، مع الحفاظ على تصميم GOLD V2.3 والشعارات وبقية وظائف التطبيق."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v335-matches-transition-logos-20261216_235625_598040.apk",
-  "sha256": "3eac717281558b478ceee5253059914046c73de7b0512e10ae7f526c36ac903c"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v336-matches-stable-transition-logos-20261217_000552_130618.apk",
+  "sha256": "7fa468fbbe0445877cb0ac0340cbb78246606956023116cc28fd5575a917734b"
 }
