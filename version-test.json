@@ -1,11 +1,10 @@
 {
-  "versionCode": 326,
-  "versionName": "1.0.232",
+  "versionCode": 327,
+  "versionName": "1.0.233",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تصحيح تطبيق الثيم الداكن على نافذة الترجمة المباشرة عند إنشائها، مع تنسيق GOLD وحجم مناسب للشاشة.",
-    "الحفاظ على آلية اختيار الترجمة وأزرار الموافقة والإلغاء وقائمة الصوت ومحرك التشغيل دون تغيير."
+    "إضافة عرض اسم السيرفر الحالي ورقم إصدار التطبيق في الصفحة الرئيسية دون تعديل مسارات السيرفرات أو المشغل."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v326-20261216-183026-211966.apk",
-  "sha256": "9ab2338c613f5eedbad41931be021d9e297f77cc693c183cbde412a1ce9368d3"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v327-smart-home.apk",
+  "sha256": "1744430d752626a5e9a4c3ea0fd25a679d66274711e2bc9de2fe5c314081c988"
 }
