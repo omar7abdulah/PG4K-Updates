@@ -1,11 +1,11 @@
 {
-  "versionCode": 325,
-  "versionName": "1.0.231",
+  "versionCode": 326,
+  "versionName": "1.0.232",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "توحيد تصميم نافذة الترجمة في البث المباشر مع ثيم GOLD، وتحسين الألوان والحجم حسب الشاشة.",
-    "الحفاظ على آلية اختيار الترجمة وإيقافها، وقائمة الصوت ومحرك التشغيل دون تغيير."
+    "تصحيح تطبيق الثيم الداكن على نافذة الترجمة المباشرة عند إنشائها، مع تنسيق GOLD وحجم مناسب للشاشة.",
+    "الحفاظ على آلية اختيار الترجمة وأزرار الموافقة والإلغاء وقائمة الصوت ومحرك التشغيل دون تغيير."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v325-20261216-182128-612747.apk",
-  "sha256": "493970d604cbfb488f4b78738cff87b3e7c2ed5b80cd2ac0e3068f812a1e3f24"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v326-20261216-183026-211966.apk",
+  "sha256": "9ab2338c613f5eedbad41931be021d9e297f77cc693c183cbde412a1ce9368d3"
 }
