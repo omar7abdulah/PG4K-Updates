@@ -1,10 +1,10 @@
 {
-  "versionCode": 329,
-  "versionName": "1.0.235",
+  "versionCode": 330,
+  "versionName": "1.0.236",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تصحيح اسم عرض سيرفر EAGLE TV في الصفحة الرئيسية فقط دون تغيير مسارات السيرفرات أو تسجيل الدخول."
+    "إتاحة فتح قائمة مسار الصوت والترجمة ومعلومات البث بالضغط المطوّل باللمس في وضع ملء الشاشة، مع الحفاظ على التحكم الحالي بالريموت."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v329-eagle-label-20261216_200148_701391.apk",
-  "sha256": "9fd82e81be7c104c8c75701ed031aaad9570c57c1cb0d4cdf65df55b0a4142b6"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v330-live-touch-20261216_205420_961581.apk",
+  "sha256": "64667c26301b7910e1cc989b5c9f8fba1868a8d649d9296a12d6bfb5436053d3"
 }
