@@ -1,10 +1,10 @@
 {
-  "versionCode": 333,
-  "versionName": "1.0.239",
+  "versionCode": 334,
+  "versionName": "1.0.240",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تثبيت شعارات الفرق فوق الأسماء وتوحيد محاذاة بطاقات مباريات اليوم وتحسين جدولة تحميل الشعارات، مع الحفاظ على بقية وظائف التطبيق."
+    "تثبيت أبعاد بطاقات مباريات اليوم عند الدخول وتحسين ظهور الشعارات المحفوظة وجدولة تحميل الشعارات الجديدة، مع الحفاظ على التصميم وبقية وظائف التطبيق."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v333-matches-gold-v22-logos-20261216_232331_885669.apk",
-  "sha256": "011b392af6c4301be001cd2fb1eadd9d6015db68dc4e5bca1de8ed71fd165ccc"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v334-matches-gold-v23-logos-20261216_234058_579700.apk",
+  "sha256": "5813d3feceb7f01395519276a25a9840f5fcbfec9c9474a98603edea62f0756d"
 }
