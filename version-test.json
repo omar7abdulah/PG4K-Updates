@@ -1,10 +1,10 @@
 {
-  "versionCode": 330,
-  "versionName": "1.0.236",
+  "versionCode": 331,
+  "versionName": "1.0.237",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "إتاحة فتح قائمة مسار الصوت والترجمة ومعلومات البث بالضغط المطوّل باللمس في وضع ملء الشاشة، مع الحفاظ على التحكم الحالي بالريموت."
+    "تحسين تصميم شاشة مباريات اليوم وتجاوبها وإبراز النتائج وحالة المباريات وتحسين التنقل والتمرير، مع رموز فرق بديلة والمحافظة على التحسينات السابقة."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v330-live-touch-20261216_205420_961581.apk",
-  "sha256": "64667c26301b7910e1cc989b5c9f8fba1868a8d649d9296a12d6bfb5436053d3"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v331-matches-gold-neutral-20261216_230001_079181.apk",
+  "sha256": "aeacf3b4db83d277b6a52a8660afc75e014cbdb7e40900df78e0fcbd5f5e1f1d"
 }
