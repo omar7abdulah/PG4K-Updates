@@ -1,10 +1,11 @@
 {
-  "versionCode": 320,
-  "versionName": "1.0.226",
+  "versionCode": 321,
+  "versionName": "1.0.227",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تصحيح معرّف سيرفر TIGER في طلبات Dedicated Route فقط، دون تغيير بقية السيرفرات أو وظائف التطبيق."
+    "تحسين قائمة المسارات الصوتية بثيم GOLD وتوضيح المسار النشط وعدد المسارات المتاحة.",
+    "تنبيه ذكي عند توفر أكثر من مسار صوتي ومؤشر في معلومات القناة، دون تغيير محرك التشغيل."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v320-20261114-004957.apk",
-  "sha256": "7f4565a7853203ae5516e7a1eb52ebdbcd7cf61f24ab4bc51cfe44616998cd66"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v321-20261216-171440-835309.apk",
+  "sha256": "f1ab996ca7956e88f7d3012fd4a9c16a0c3d85444096d99a481382c6596310fb"
 }
