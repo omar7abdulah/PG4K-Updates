@@ -1,10 +1,10 @@
 {
-  "versionCode": 328,
-  "versionName": "1.0.234",
+  "versionCode": 329,
+  "versionName": "1.0.235",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "إظهار كلمة المرور أثناء الكتابة وإلغاء التصحيح التلقائي واقتراح الكلمات في حقل كلمة المرور، مع المحافظة على تحسينات الإصدار السابق."
+    "تصحيح اسم عرض سيرفر EAGLE TV في الصفحة الرئيسية فقط دون تغيير مسارات السيرفرات أو تسجيل الدخول."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v328-password-visibility-20261216_195050_614386.apk",
-  "sha256": "2307d1ef5e385b37937e698968240c563961b653e7dc45a4fc2b1adfd809aa19"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v329-eagle-label-20261216_200148_701391.apk",
+  "sha256": "9fd82e81be7c104c8c75701ed031aaad9570c57c1cb0d4cdf65df55b0a4142b6"
 }
