@@ -1,10 +1,10 @@
 {
-  "versionCode": 336,
-  "versionName": "1.0.242",
+  "versionCode": 337,
+  "versionName": "1.0.243",
   "title": "يتوفر تحديث تجريبي جديد لـ PG 4K",
   "features": [
-    "تحسين حركة الدخول والخروج من شاشة مباريات اليوم لمعالجة الرمش والتداخل اللحظي، مع الحفاظ على تصميم GOLD V2.3 والشعارات وبقية وظائف التطبيق."
+    "إزالة الخلفية السوداء الخارجية لشعار Premium Gate في الصفحة الرئيسية باستخدام صورة شفافة، مع الحفاظ على الشعار الأصلي والتصميم وبقية وظائف التطبيق."
   ],
-  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v336-matches-stable-transition-logos-20261217_000552_130618.apk",
-  "sha256": "7fa468fbbe0445877cb0ac0340cbb78246606956023116cc28fd5575a917734b"
+  "apkUrl": "https://raw.githubusercontent.com/omar7abdulah/PG4K-Updates/main/PG4K-test-v337-transparent-logo-20261217_174516_075903.apk",
+  "sha256": "e15acde48c196f0ea6ebf45ee3363fe929105db35fbc19a7d2e26afda0f358b0"
 }
